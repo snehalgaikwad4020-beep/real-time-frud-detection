@@ -1,0 +1,501 @@
+amount,transaction_hour,merchant_category,account_age_days,transactions_last_24h,distance_from_home_km,is_international,description,is_fraud
+74.05,9,travel,445,6,3.02,0,local fuel payment,0
+19.3,8,restaurant,2846,6,14.22,0,urgent wire transfer,1
+115.64,17,travel,1154,3,23.26,0,monthly subscription,0
+139.85,3,fuel,2951,1,15.06,0,monthly subscription,0
+7.76,5,electronics,3437,3,0.22,0,local fuel payment,0
+14.85,14,electronics,4247,3,1.88,0,grocery purchase,0
+62.04,16,fuel,2470,2,46.92,1,monthly subscription,0
+39.8,2,restaurant,24,1,28.36,0,cash withdrawal abroad,1
+53.69,12,travel,1404,3,27.09,0,monthly subscription,0
+23.27,8,online,4266,5,43.19,0,grocery purchase,0
+131.55,12,travel,2666,4,24.25,0,grocery purchase,0
+118.84,23,travel,3095,6,75.77,0,monthly subscription,0
+58.32,1,travel,2289,4,47.06,0,cash withdrawal abroad,1
+168.55,23,online,814,9,6.34,1,unrecognized online purchase,1
+87.14,10,groceries,4483,2,8.25,0,local fuel payment,0
+23.12,18,electronics,3864,3,14.88,0,monthly subscription,0
+78.94,10,electronics,4975,2,6.17,0,monthly subscription,0
+20.93,7,restaurant,4277,3,39.13,0,grocery purchase,0
+131.43,18,electronics,1456,2,3.86,0,monthly subscription,0
+51.94,16,online,1272,2,17.82,0,grocery purchase,0
+45.38,3,restaurant,1243,4,27.35,0,local fuel payment,0
+27.63,16,restaurant,4594,2,17.87,0,grocery purchase,0
+185.4,18,restaurant,2785,4,5.9,0,local fuel payment,0
+46.78,9,groceries,2272,7,13.71,0,grocery purchase,0
+35.58,22,electronics,4841,3,3.08,0,monthly subscription,0
+38.39,15,fuel,3017,2,14.6,0,grocery purchase,0
+92.97,8,travel,4547,6,16.18,0,grocery purchase,0
+78.68,0,groceries,4923,4,13.92,0,local fuel payment,0
+82.49,16,groceries,398,2,15.78,0,grocery purchase,0
+84.0,5,restaurant,1808,1,5.64,0,monthly subscription,0
+464.82,18,fuel,3670,1,67.54,0,local fuel payment,0
+36.36,12,travel,4065,2,25.85,0,monthly subscription,0
+32.71,11,restaurant,743,3,19.4,0,grocery purchase,0
+24.2,3,restaurant,1592,4,21.69,0,monthly subscription,0
+101.09,17,restaurant,2741,4,9.55,0,monthly subscription,0
+168.84,3,online,3996,3,51.66,0,unrecognized online purchase,1
+48.72,10,online,565,2,3.06,0,grocery purchase,0
+23.57,20,travel,3004,1,0.85,0,monthly subscription,0
+23.94,22,restaurant,1482,4,22.24,0,monthly subscription,0
+104.65,23,electronics,1082,6,17.42,0,grocery purchase,0
+114.81,22,electronics,2577,2,7.91,0,monthly subscription,0
+93.99,13,fuel,2070,5,79.26,0,monthly subscription,0
+28.06,4,fuel,3178,0,24.92,0,grocery purchase,0
+68.87,20,electronics,1588,3,14.46,0,monthly subscription,0
+61.36,19,online,4116,4,31.34,1,unrecognized online purchase,1
+67.94,23,travel,391,4,3.54,0,monthly subscription,0
+130.51,15,groceries,4309,0,8.34,0,monthly subscription,0
+68.28,3,groceries,150,3,4.45,1,local fuel payment,0
+107.65,12,restaurant,3679,4,4.71,0,monthly subscription,0
+58.42,10,electronics,1733,2,30.19,0,grocery purchase,0
+72.9,20,electronics,1917,2,12.65,0,monthly subscription,0
+102.65,9,fuel,96,2,16.41,0,monthly subscription,0
+12.72,7,electronics,3510,2,7.43,0,monthly subscription,0
+39.66,1,fuel,828,1,2.64,1,unrecognized online purchase,1
+34.11,20,groceries,3296,3,6.04,0,grocery purchase,0
+28.82,18,groceries,3626,3,6.25,0,cash withdrawal abroad,1
+41.47,0,online,4226,2,18.84,0,local fuel payment,0
+243.46,10,electronics,3540,5,26.05,0,local fuel payment,0
+22.97,11,travel,1508,5,83.54,0,local fuel payment,0
+143.78,11,electronics,3693,5,44.65,0,grocery purchase,0
+10.15,22,electronics,4129,2,91.35,0,monthly subscription,0
+39.06,3,travel,1586,1,30.9,0,monthly subscription,0
+64.25,7,travel,621,4,0.22,0,urgent wire transfer,1
+98.12,4,restaurant,4450,5,2.32,0,monthly subscription,0
+111.19,5,groceries,740,4,18.14,0,monthly subscription,0
+120.7,21,travel,2969,2,13.86,0,grocery purchase,0
+38.52,22,electronics,1182,2,4.98,0,local fuel payment,0
+34.39,1,fuel,631,3,5.2,0,local fuel payment,0
+128.76,15,online,3882,4,27.02,1,cash withdrawal abroad,1
+45.09,5,online,719,4,8.88,0,monthly subscription,0
+15.25,4,travel,3351,0,27.67,0,monthly subscription,0
+17.58,7,fuel,3465,2,24.86,0,local fuel payment,0
+21.77,4,groceries,302,4,10.26,0,local fuel payment,0
+89.76,11,fuel,865,4,15.61,0,monthly subscription,0
+62.96,23,groceries,3972,1,7.55,0,local fuel payment,0
+108.91,14,groceries,2536,6,19.02,0,local fuel payment,0
+35.61,17,restaurant,607,3,52.49,0,local fuel payment,0
+63.98,11,travel,4958,6,30.02,0,grocery purchase,0
+102.06,0,electronics,1325,1,20.03,0,local fuel payment,0
+40.07,2,groceries,21,5,27.73,0,monthly subscription,0
+86.21,6,restaurant,4620,3,10.9,1,grocery purchase,0
+28.16,5,restaurant,83,3,10.79,0,local fuel payment,0
+37.98,20,fuel,2767,3,3.0,0,local fuel payment,0
+37.27,20,online,4965,2,9.72,0,monthly subscription,0
+16.51,20,electronics,2889,4,15.81,0,monthly subscription,0
+88.85,15,travel,2923,5,8.58,0,monthly subscription,0
+34.14,13,groceries,1941,3,1.3,0,grocery purchase,0
+55.28,15,travel,635,3,0.91,0,local fuel payment,0
+88.3,9,travel,2863,3,7.14,0,grocery purchase,0
+85.33,16,travel,4486,4,4.74,0,monthly subscription,0
+106.21,19,travel,456,2,12.4,0,grocery purchase,0
+49.48,18,fuel,4402,3,18.28,0,local fuel payment,0
+35.76,14,groceries,2075,4,17.83,0,local fuel payment,0
+50.41,1,fuel,2681,5,4.18,0,monthly subscription,0
+10.1,17,electronics,827,6,29.96,0,monthly subscription,0
+12.84,8,restaurant,3109,2,47.68,0,local fuel payment,0
+14.55,17,fuel,912,2,18.97,0,local fuel payment,0
+20.14,12,online,1366,2,15.96,0,local fuel payment,0
+81.43,21,electronics,3608,1,4.28,0,grocery purchase,0
+22.08,8,travel,253,5,0.56,0,monthly subscription,0
+37.41,22,fuel,2236,0,26.92,0,local fuel payment,0
+200.18,20,fuel,2973,1,51.54,0,grocery purchase,0
+38.23,7,electronics,661,4,60.17,0,local fuel payment,0
+114.15,11,fuel,1474,5,1.08,0,grocery purchase,0
+21.46,12,electronics,1718,1,22.23,0,local fuel payment,0
+44.46,18,travel,3318,5,12.58,0,monthly subscription,0
+21.11,16,travel,4883,4,0.39,0,local fuel payment,0
+38.9,20,online,4181,3,10.14,0,local fuel payment,0
+126.51,8,restaurant,949,2,5.64,0,grocery purchase,0
+9.71,12,groceries,91,5,14.89,0,monthly subscription,0
+84.3,10,online,260,1,22.41,0,local fuel payment,0
+69.25,21,restaurant,2978,2,14.74,0,grocery purchase,0
+30.14,7,groceries,782,4,18.88,0,local fuel payment,0
+12.86,14,restaurant,1157,7,18.15,0,grocery purchase,0
+58.68,2,fuel,4237,6,0.02,0,monthly subscription,0
+32.15,20,online,4369,4,67.83,0,monthly subscription,0
+68.9,9,electronics,4195,4,31.18,0,local fuel payment,0
+55.8,8,fuel,1269,2,0.58,0,local fuel payment,0
+270.91,13,travel,3098,2,5.03,0,monthly subscription,0
+42.98,11,travel,3054,4,5.3,0,grocery purchase,0
+19.62,20,fuel,927,2,2.35,0,monthly subscription,0
+65.32,12,restaurant,2768,1,1.58,0,monthly subscription,0
+68.03,12,online,2626,2,13.83,0,local fuel payment,0
+212.55,2,restaurant,1981,6,2.32,0,urgent wire transfer,1
+125.85,0,fuel,3758,2,28.11,0,monthly subscription,0
+78.01,9,fuel,3388,3,13.92,0,local fuel payment,0
+235.88,23,electronics,2663,1,5.05,0,grocery purchase,0
+16.63,22,restaurant,3629,2,26.1,0,grocery purchase,0
+28.8,15,travel,3815,5,22.59,0,grocery purchase,0
+21.62,15,travel,2835,6,57.22,0,local fuel payment,0
+36.97,9,online,1339,0,3.46,0,unrecognized online purchase,1
+13.78,4,fuel,3792,4,2.93,0,monthly subscription,0
+103.04,0,electronics,3588,2,3.21,0,local fuel payment,0
+43.72,8,online,4917,7,8.86,0,local fuel payment,0
+12.54,7,online,749,4,36.82,0,local fuel payment,0
+19.78,4,travel,2096,1,63.64,0,unrecognized online purchase,1
+74.7,6,fuel,4621,2,18.1,1,monthly subscription,0
+126.23,0,electronics,2573,3,33.39,0,monthly subscription,0
+402.11,14,restaurant,4713,3,83.32,0,unrecognized online purchase,1
+1006.13,22,online,63,3,0.63,0,unrecognized online purchase,1
+82.63,16,fuel,176,3,48.16,0,monthly subscription,0
+20.3,10,restaurant,3980,4,7.55,0,grocery purchase,0
+6.48,10,fuel,1792,1,0.22,0,grocery purchase,0
+71.36,7,online,2601,2,9.96,0,monthly subscription,0
+24.22,3,electronics,2140,3,57.17,0,grocery purchase,0
+36.04,14,electronics,2040,3,10.4,0,monthly subscription,0
+29.6,13,electronics,4697,2,14.18,0,local fuel payment,0
+47.43,0,online,471,7,5.46,0,monthly subscription,0
+158.54,9,fuel,3861,3,0.07,0,monthly subscription,0
+63.88,6,groceries,4448,1,47.79,0,grocery purchase,0
+46.59,4,groceries,3287,5,17.15,0,cash withdrawal abroad,1
+19.38,16,fuel,1975,2,1.39,0,monthly subscription,0
+10.23,12,restaurant,800,4,19.93,0,grocery purchase,0
+33.57,15,electronics,3413,0,5.45,0,grocery purchase,0
+51.74,17,fuel,2344,3,1.15,0,local fuel payment,0
+319.87,23,restaurant,747,4,9.33,0,local fuel payment,0
+62.19,19,fuel,1798,4,35.35,0,monthly subscription,0
+145.87,14,online,4807,9,41.78,0,local fuel payment,0
+33.14,21,fuel,1327,1,24.79,0,grocery purchase,0
+16.69,11,restaurant,893,4,20.86,0,grocery purchase,0
+20.8,23,restaurant,3410,5,5.14,0,local fuel payment,0
+26.44,18,fuel,998,9,3.16,1,grocery purchase,0
+458.73,15,groceries,4599,4,33.52,0,monthly subscription,0
+24.01,21,electronics,4295,5,9.07,0,grocery purchase,0
+126.28,12,groceries,4917,2,52.55,0,grocery purchase,0
+22.13,17,fuel,4563,3,16.04,0,monthly subscription,0
+138.6,6,groceries,1219,1,25.5,0,monthly subscription,0
+80.23,23,fuel,1061,1,20.81,1,cash withdrawal abroad,1
+46.68,14,electronics,1713,2,13.0,0,local fuel payment,0
+52.42,18,groceries,2349,5,0.23,0,monthly subscription,0
+28.37,11,groceries,4400,3,2.84,0,monthly subscription,0
+85.29,20,fuel,3667,0,4.66,0,grocery purchase,0
+34.64,1,groceries,3222,6,1.44,0,grocery purchase,0
+16.03,2,online,4391,4,2.72,0,grocery purchase,0
+15.21,12,restaurant,3229,5,16.18,0,local fuel payment,0
+64.88,17,restaurant,1895,1,18.07,1,grocery purchase,0
+264.83,19,travel,2065,1,24.57,0,monthly subscription,0
+64.07,10,restaurant,2585,2,4.06,0,local fuel payment,0
+48.49,15,fuel,444,3,31.36,0,urgent wire transfer,1
+72.66,13,electronics,3708,6,4.64,1,monthly subscription,0
+201.54,23,groceries,3264,3,0.41,0,grocery purchase,0
+67.99,15,fuel,3655,1,9.87,0,monthly subscription,0
+36.2,10,restaurant,2670,4,4.01,0,monthly subscription,0
+165.06,23,groceries,3915,3,17.85,0,grocery purchase,0
+83.83,2,groceries,4748,3,50.9,1,unrecognized online purchase,1
+253.6,23,electronics,2850,4,11.48,0,urgent wire transfer,1
+65.58,3,fuel,2222,3,49.65,0,grocery purchase,0
+16.05,6,electronics,523,2,9.32,0,grocery purchase,0
+13.9,19,electronics,3893,3,0.54,0,grocery purchase,0
+284.56,17,travel,4519,6,47.84,0,local fuel payment,0
+306.02,23,groceries,3497,4,12.74,0,urgent wire transfer,1
+45.63,17,groceries,4327,6,38.71,0,urgent wire transfer,1
+37.22,15,groceries,4306,1,4.7,0,local fuel payment,0
+235.44,8,restaurant,3990,1,15.8,0,monthly subscription,0
+18.05,0,restaurant,2514,3,1.66,0,monthly subscription,0
+22.32,2,electronics,500,3,18.61,0,local fuel payment,0
+103.89,7,groceries,17,4,10.02,0,local fuel payment,0
+36.8,0,electronics,1022,6,32.84,0,cash withdrawal abroad,1
+54.32,12,online,2155,2,18.73,0,grocery purchase,0
+46.37,18,travel,3718,7,19.57,0,monthly subscription,0
+76.52,23,electronics,2279,7,8.92,0,grocery purchase,0
+223.07,11,fuel,116,2,21.11,0,grocery purchase,0
+59.77,21,travel,1052,5,27.37,0,local fuel payment,0
+103.95,23,electronics,4896,1,14.89,0,monthly subscription,0
+7.03,20,electronics,4940,3,35.28,0,monthly subscription,0
+52.0,11,electronics,1886,2,5.26,0,grocery purchase,0
+23.49,7,restaurant,4025,2,13.8,0,grocery purchase,0
+16.14,23,fuel,3596,1,19.35,1,cash withdrawal abroad,1
+22.69,5,groceries,4656,1,8.57,0,monthly subscription,0
+39.09,9,groceries,4437,0,4.46,1,grocery purchase,0
+136.44,1,electronics,3144,3,2.01,0,monthly subscription,0
+14.49,19,online,1973,1,17.41,0,grocery purchase,0
+56.3,15,groceries,3133,2,5.49,0,monthly subscription,0
+33.64,2,groceries,1596,3,1.27,0,monthly subscription,0
+39.34,5,restaurant,1741,5,16.58,0,grocery purchase,0
+148.82,13,electronics,3044,3,2.2,0,monthly subscription,0
+93.51,12,travel,2857,0,41.56,0,grocery purchase,0
+207.97,19,travel,2905,2,1.69,0,grocery purchase,0
+46.78,6,fuel,1923,6,27.2,0,local fuel payment,0
+27.22,22,fuel,2046,3,19.89,1,local fuel payment,0
+43.65,10,fuel,51,2,1.03,1,monthly subscription,0
+69.58,19,travel,3009,3,8.7,0,local fuel payment,0
+65.14,5,fuel,2879,1,33.84,0,monthly subscription,0
+18.46,0,online,4676,2,3.26,0,grocery purchase,0
+59.77,1,travel,2521,5,12.36,0,local fuel payment,0
+68.6,8,electronics,2338,5,34.24,0,monthly subscription,0
+676.87,22,groceries,339,2,3.69,0,cash withdrawal abroad,1
+356.68,1,fuel,984,5,5.62,0,urgent wire transfer,1
+23.26,8,groceries,1690,2,2.1,1,grocery purchase,0
+40.96,2,travel,1886,5,47.33,0,local fuel payment,0
+12.64,22,restaurant,1814,4,1.83,0,monthly subscription,0
+30.24,16,groceries,1971,3,59.09,1,cash withdrawal abroad,1
+74.86,18,online,3844,2,9.63,0,grocery purchase,0
+182.34,17,electronics,656,3,30.5,0,local fuel payment,0
+26.34,15,electronics,1661,6,26.49,1,grocery purchase,0
+28.38,18,fuel,815,3,18.56,1,grocery purchase,0
+6.38,0,fuel,1539,1,10.91,0,local fuel payment,0
+46.4,20,electronics,3423,1,17.65,0,grocery purchase,0
+18.87,17,online,234,3,7.34,0,monthly subscription,0
+32.15,17,online,1698,0,20.88,0,local fuel payment,0
+22.72,9,travel,119,3,0.13,0,local fuel payment,0
+49.69,19,restaurant,4774,0,1.3,0,urgent wire transfer,1
+9.41,9,travel,3636,2,2.13,0,local fuel payment,0
+12.59,1,online,1218,4,3.44,0,local fuel payment,0
+459.09,21,travel,991,3,5.24,0,unrecognized online purchase,1
+15.07,5,travel,495,2,34.35,0,cash withdrawal abroad,1
+18.23,2,restaurant,2364,7,71.22,0,local fuel payment,0
+342.72,14,restaurant,3767,2,3.96,0,grocery purchase,0
+997.32,5,groceries,2921,2,1.34,0,urgent wire transfer,1
+16.92,20,fuel,4405,5,4.41,0,grocery purchase,0
+37.78,10,electronics,1719,1,22.74,0,grocery purchase,0
+76.83,0,fuel,1391,3,33.98,0,grocery purchase,0
+307.57,22,fuel,2390,4,10.08,0,unrecognized online purchase,1
+20.35,12,online,1011,4,9.34,0,grocery purchase,0
+42.72,6,online,4878,3,17.28,0,grocery purchase,0
+118.79,16,fuel,929,1,24.16,0,monthly subscription,0
+84.33,12,restaurant,2394,3,15.3,0,local fuel payment,0
+37.48,0,online,2610,3,0.55,1,urgent wire transfer,1
+47.76,18,travel,286,5,74.92,0,monthly subscription,0
+13.81,9,restaurant,2342,2,9.58,0,cash withdrawal abroad,1
+43.03,16,restaurant,2274,2,11.81,0,monthly subscription,0
+41.83,21,groceries,1297,4,1.79,0,monthly subscription,0
+68.87,14,online,640,4,1.15,0,monthly subscription,0
+31.33,16,restaurant,226,2,1.31,0,grocery purchase,0
+87.49,6,electronics,43,1,14.22,0,grocery purchase,0
+150.31,5,electronics,2407,2,1.19,0,local fuel payment,0
+63.78,9,electronics,450,1,60.19,0,monthly subscription,0
+77.61,20,online,4796,1,12.47,0,grocery purchase,0
+57.58,12,online,1224,2,12.13,0,grocery purchase,0
+54.6,8,restaurant,3262,2,35.71,0,local fuel payment,0
+26.53,18,fuel,3367,1,11.8,0,grocery purchase,0
+74.93,20,groceries,2478,5,4.09,0,grocery purchase,0
+49.54,21,online,4418,6,20.94,0,local fuel payment,0
+442.82,7,groceries,554,3,0.66,0,monthly subscription,0
+263.32,17,travel,1170,3,2.41,0,monthly subscription,0
+80.31,14,groceries,1262,0,16.87,0,local fuel payment,0
+25.46,10,online,677,4,0.31,0,grocery purchase,0
+17.95,9,electronics,1474,2,15.16,1,monthly subscription,0
+179.67,2,travel,1564,2,38.37,0,local fuel payment,0
+71.0,6,groceries,3824,4,85.31,0,monthly subscription,0
+88.25,13,electronics,1508,3,28.94,0,grocery purchase,0
+9.54,21,restaurant,4383,2,4.3,0,local fuel payment,0
+138.03,20,online,3863,3,7.98,0,urgent wire transfer,1
+86.01,4,fuel,4508,5,6.05,0,grocery purchase,0
+17.99,16,fuel,527,3,6.51,0,grocery purchase,0
+34.07,2,online,4922,3,21.56,0,local fuel payment,0
+71.07,16,online,3070,1,36.28,0,cash withdrawal abroad,1
+57.54,8,travel,4911,2,8.45,0,local fuel payment,0
+40.77,10,online,1774,2,0.21,0,unrecognized online purchase,1
+49.23,17,fuel,4765,4,6.4,0,local fuel payment,0
+42.44,10,online,2943,2,14.19,0,local fuel payment,0
+63.6,19,groceries,360,2,4.76,0,monthly subscription,0
+237.81,12,groceries,2051,3,8.5,0,grocery purchase,0
+4.19,23,online,689,3,33.69,1,monthly subscription,0
+43.08,15,restaurant,4706,3,5.49,0,cash withdrawal abroad,1
+65.14,7,travel,1523,3,12.47,0,local fuel payment,0
+73.41,18,online,1112,0,13.75,0,grocery purchase,0
+37.64,9,groceries,2764,3,35.74,0,monthly subscription,0
+9.42,12,restaurant,2126,4,9.62,0,local fuel payment,0
+75.79,3,travel,485,3,15.93,0,grocery purchase,0
+307.15,2,groceries,4082,2,7.93,0,local fuel payment,0
+11.78,13,restaurant,4229,2,8.63,0,cash withdrawal abroad,1
+129.52,4,online,3715,4,90.16,0,unrecognized online purchase,1
+39.31,23,groceries,3084,5,13.09,0,grocery purchase,0
+51.35,20,groceries,2013,4,73.29,0,grocery purchase,0
+19.05,16,fuel,2712,3,11.06,0,monthly subscription,0
+39.08,17,groceries,2605,7,0.96,0,monthly subscription,0
+200.35,14,restaurant,827,4,2.01,0,grocery purchase,0
+97.77,1,online,409,2,0.73,0,cash withdrawal abroad,1
+308.68,9,restaurant,1267,1,20.07,0,urgent wire transfer,1
+177.22,11,travel,2272,3,15.82,0,local fuel payment,0
+84.7,21,travel,802,4,4.66,0,grocery purchase,0
+312.29,5,restaurant,534,0,24.38,0,monthly subscription,0
+84.69,11,groceries,4259,1,31.9,1,local fuel payment,0
+124.96,8,fuel,1875,0,15.79,0,grocery purchase,0
+40.59,3,electronics,2921,6,10.66,0,grocery purchase,0
+58.36,2,restaurant,2620,5,7.96,0,local fuel payment,0
+27.18,8,travel,3675,2,4.53,0,grocery purchase,0
+146.88,1,restaurant,3699,2,12.99,0,local fuel payment,0
+16.81,1,restaurant,1480,2,18.18,0,monthly subscription,0
+119.38,8,travel,4239,1,12.54,0,cash withdrawal abroad,1
+45.12,4,electronics,1856,1,14.16,0,grocery purchase,0
+176.13,13,groceries,4176,2,68.55,0,urgent wire transfer,1
+115.68,0,electronics,2024,5,52.88,1,unrecognized online purchase,1
+337.19,7,travel,555,5,9.64,0,local fuel payment,0
+113.38,10,groceries,3800,1,5.77,0,local fuel payment,0
+11.34,23,fuel,151,3,154.68,1,urgent wire transfer,1
+51.06,15,fuel,3861,3,2.35,0,monthly subscription,0
+16.91,21,groceries,216,1,22.55,0,monthly subscription,0
+32.52,8,travel,1034,3,33.73,0,monthly subscription,0
+247.45,10,groceries,3017,3,0.39,0,grocery purchase,0
+103.29,10,restaurant,4707,1,57.93,0,monthly subscription,0
+27.14,21,electronics,2042,5,11.69,0,monthly subscription,0
+19.81,23,groceries,604,3,21.19,1,grocery purchase,0
+56.42,23,travel,1165,2,3.35,0,monthly subscription,0
+16.17,18,online,4480,3,61.83,1,urgent wire transfer,1
+27.91,12,travel,3633,3,33.68,0,grocery purchase,0
+74.59,12,restaurant,502,0,19.6,1,grocery purchase,0
+173.35,23,electronics,1925,0,7.19,0,monthly subscription,0
+100.36,6,travel,1323,2,21.55,0,grocery purchase,0
+5.52,8,travel,889,2,24.59,0,monthly subscription,0
+74.02,21,groceries,4232,2,72.27,0,monthly subscription,0
+58.68,9,restaurant,3088,3,2.55,0,local fuel payment,0
+82.59,5,electronics,898,2,12.11,1,grocery purchase,0
+274.85,13,electronics,3253,6,5.01,0,cash withdrawal abroad,1
+6.94,7,groceries,2068,5,6.38,0,grocery purchase,0
+30.23,21,restaurant,308,2,55.47,0,monthly subscription,0
+98.58,21,travel,2249,1,2.09,0,monthly subscription,0
+11.23,7,fuel,926,2,31.73,0,local fuel payment,0
+238.88,12,online,1227,3,65.45,0,monthly subscription,0
+78.91,23,restaurant,4395,1,0.46,0,local fuel payment,0
+127.3,17,fuel,3551,6,5.44,0,grocery purchase,0
+30.85,5,online,671,6,8.4,0,grocery purchase,0
+123.19,14,travel,4256,3,2.46,0,grocery purchase,0
+158.93,14,online,2871,0,1.5,0,cash withdrawal abroad,1
+68.92,15,fuel,4373,5,5.42,0,grocery purchase,0
+69.02,0,electronics,3735,4,3.89,0,grocery purchase,0
+71.55,7,travel,1697,4,22.31,0,grocery purchase,0
+23.03,20,restaurant,2674,4,22.17,0,local fuel payment,0
+47.11,5,online,2654,5,23.25,0,local fuel payment,0
+46.87,7,restaurant,3599,1,54.92,0,cash withdrawal abroad,1
+80.11,7,groceries,1242,1,1.72,0,local fuel payment,0
+148.39,4,electronics,1666,3,13.34,0,grocery purchase,0
+18.94,3,restaurant,1224,1,11.86,0,monthly subscription,0
+48.18,8,electronics,1481,4,57.11,0,grocery purchase,0
+240.2,20,restaurant,807,3,4.58,0,urgent wire transfer,1
+25.96,0,restaurant,183,5,27.27,0,local fuel payment,0
+23.99,6,groceries,4700,1,3.97,0,local fuel payment,0
+66.84,1,fuel,372,4,1.74,0,monthly subscription,0
+127.03,13,travel,4440,6,18.96,0,monthly subscription,0
+55.23,6,electronics,16,1,18.61,0,local fuel payment,0
+206.22,19,electronics,3887,2,63.39,0,grocery purchase,0
+128.61,14,restaurant,1642,2,2.19,1,monthly subscription,0
+126.7,18,online,2588,4,8.66,0,grocery purchase,0
+95.02,15,electronics,1411,7,47.82,0,local fuel payment,0
+559.84,10,fuel,2453,4,17.15,0,cash withdrawal abroad,1
+44.47,20,fuel,2258,3,28.66,0,monthly subscription,0
+7.36,11,fuel,2649,2,2.19,0,monthly subscription,0
+271.58,22,fuel,1967,3,0.42,0,unrecognized online purchase,1
+34.55,23,restaurant,2683,4,13.12,0,urgent wire transfer,1
+60.82,14,online,4127,1,7.26,0,local fuel payment,0
+202.26,16,restaurant,2173,2,21.79,0,grocery purchase,0
+11.0,6,groceries,1807,5,32.53,0,grocery purchase,0
+15.62,19,electronics,659,0,49.69,0,cash withdrawal abroad,1
+11.01,16,electronics,1799,3,51.3,0,local fuel payment,0
+24.68,21,fuel,629,7,24.07,0,grocery purchase,0
+84.74,6,fuel,913,1,1.83,0,local fuel payment,0
+92.22,18,restaurant,4761,2,7.61,0,monthly subscription,0
+71.97,11,electronics,447,0,15.74,0,local fuel payment,0
+13.29,4,travel,2410,2,56.07,0,monthly subscription,0
+5.42,4,electronics,4171,5,0.31,0,grocery purchase,0
+57.65,13,online,4766,2,31.56,0,monthly subscription,0
+34.06,7,travel,734,5,6.26,0,monthly subscription,0
+86.43,2,groceries,818,1,3.12,0,grocery purchase,0
+110.16,10,online,1863,2,2.47,0,monthly subscription,0
+62.69,15,travel,2772,6,10.51,0,grocery purchase,0
+116.76,7,fuel,4799,7,49.23,0,local fuel payment,0
+68.66,22,restaurant,1039,4,24.3,0,local fuel payment,0
+92.76,18,travel,822,2,37.11,0,grocery purchase,0
+26.99,12,electronics,1266,5,18.77,0,urgent wire transfer,1
+45.62,22,travel,4371,2,13.86,1,monthly subscription,0
+66.47,10,groceries,151,7,106.46,1,unrecognized online purchase,1
+124.03,3,groceries,1901,8,36.62,0,monthly subscription,0
+36.83,0,travel,595,2,45.68,0,grocery purchase,0
+91.94,22,electronics,786,3,0.01,0,grocery purchase,0
+41.85,23,fuel,4584,3,1.11,1,local fuel payment,0
+48.54,17,groceries,9,4,19.25,1,monthly subscription,0
+125.15,2,online,1608,5,46.63,0,local fuel payment,0
+7.44,7,restaurant,4577,3,25.62,0,monthly subscription,0
+14.93,0,groceries,3041,3,0.14,0,local fuel payment,0
+12.4,1,online,359,4,27.66,0,local fuel payment,0
+5.29,5,groceries,2325,5,32.2,0,monthly subscription,0
+27.71,13,fuel,4854,4,86.58,0,cash withdrawal abroad,1
+115.52,1,electronics,2002,5,0.1,0,monthly subscription,0
+41.06,23,fuel,2643,3,1.96,0,local fuel payment,0
+66.54,10,online,2659,2,38.54,0,monthly subscription,0
+162.26,6,online,3302,2,23.06,0,monthly subscription,0
+205.96,12,travel,937,4,9.77,0,grocery purchase,0
+50.95,18,fuel,4198,3,13.69,0,local fuel payment,0
+211.36,7,online,4943,2,15.92,1,urgent wire transfer,1
+59.87,1,restaurant,713,3,49.98,0,grocery purchase,0
+23.63,1,online,4091,2,39.36,0,monthly subscription,0
+30.13,20,electronics,4084,2,13.63,0,monthly subscription,0
+12.42,2,travel,3708,3,12.03,0,grocery purchase,0
+22.46,15,fuel,1855,2,9.98,0,local fuel payment,0
+38.17,9,restaurant,2344,1,17.51,0,local fuel payment,0
+121.95,18,online,4196,3,31.55,0,local fuel payment,0
+305.14,1,restaurant,765,8,27.41,0,urgent wire transfer,1
+13.71,21,restaurant,4143,1,44.53,0,grocery purchase,0
+80.87,16,fuel,4603,5,18.51,0,grocery purchase,0
+19.29,10,travel,3409,2,21.37,0,local fuel payment,0
+87.77,4,electronics,1707,4,12.65,0,grocery purchase,0
+47.89,23,electronics,2796,1,43.82,0,local fuel payment,0
+8.75,7,restaurant,251,2,91.93,0,unrecognized online purchase,1
+138.14,11,fuel,4659,5,10.21,0,grocery purchase,0
+29.81,9,restaurant,1712,2,25.0,0,local fuel payment,0
+32.01,5,groceries,286,8,4.62,0,grocery purchase,0
+18.73,9,restaurant,3972,1,18.13,1,monthly subscription,0
+28.38,3,fuel,3288,1,28.67,1,unrecognized online purchase,1
+83.75,0,online,3113,2,7.13,1,cash withdrawal abroad,1
+45.18,6,electronics,271,1,12.8,0,monthly subscription,0
+75.84,2,electronics,3754,2,66.67,0,cash withdrawal abroad,1
+78.41,9,groceries,3186,0,0.08,0,monthly subscription,0
+204.52,20,restaurant,3968,3,44.95,0,local fuel payment,0
+38.75,3,restaurant,4136,3,71.77,0,local fuel payment,0
+12.47,0,online,1060,6,22.46,0,local fuel payment,0
+158.73,2,groceries,1053,2,21.52,0,monthly subscription,0
+39.19,12,travel,4618,5,10.99,0,monthly subscription,0
+166.43,6,online,2655,0,42.82,0,local fuel payment,0
+80.11,11,groceries,2190,3,21.78,0,local fuel payment,0
+47.89,0,fuel,1436,2,17.69,0,local fuel payment,0
+77.38,7,electronics,3195,1,13.83,0,monthly subscription,0
+384.14,9,online,3770,4,22.9,0,unrecognized online purchase,1
+435.71,10,online,12,6,0.04,0,local fuel payment,0
+58.52,13,online,2763,2,7.98,0,local fuel payment,0
+64.08,18,travel,4966,2,15.79,0,grocery purchase,0
+160.17,11,fuel,1403,2,17.42,0,unrecognized online purchase,1
+23.44,20,restaurant,1405,2,12.65,0,local fuel payment,0
+76.18,12,online,4390,1,44.63,0,urgent wire transfer,1
+53.2,6,groceries,311,2,23.45,0,local fuel payment,0
+74.73,5,online,1988,1,19.02,0,grocery purchase,0
+23.73,7,electronics,2291,1,67.72,1,cash withdrawal abroad,1
+11.14,14,groceries,3989,3,40.96,0,local fuel payment,0
+6.87,5,fuel,646,0,48.39,0,local fuel payment,0
+17.86,21,restaurant,2170,2,37.87,0,grocery purchase,0
+34.51,11,groceries,762,5,25.04,0,monthly subscription,0
+40.72,20,groceries,3938,4,30.99,0,local fuel payment,0
+378.88,16,online,3161,4,9.2,0,unrecognized online purchase,1
+165.01,8,online,2484,3,3.75,0,local fuel payment,0
+20.86,5,groceries,1965,3,26.82,0,grocery purchase,0
+77.3,17,online,766,2,2.1,0,grocery purchase,0
+36.34,7,online,4609,1,20.97,0,local fuel payment,0
+41.08,5,online,3238,2,1.14,0,monthly subscription,0
+65.71,22,travel,1596,2,21.51,0,monthly subscription,0
+101.41,11,fuel,2070,5,3.28,1,local fuel payment,0
+38.89,1,online,3631,4,11.49,0,grocery purchase,0
+158.2,11,online,3598,1,6.4,0,monthly subscription,0
+17.43,11,fuel,2306,1,13.31,0,monthly subscription,0
+54.95,20,travel,1515,3,10.17,0,local fuel payment,0
+733.39,17,groceries,3300,2,2.46,0,urgent wire transfer,1
+68.24,4,travel,3291,5,2.26,0,urgent wire transfer,1
+228.88,3,groceries,2998,3,1.19,0,urgent wire transfer,1
+59.83,14,travel,365,0,14.77,0,monthly subscription,0
+97.59,1,groceries,2364,4,1.72,0,urgent wire transfer,1
+51.58,7,restaurant,3069,3,8.23,0,monthly subscription,0
+46.04,3,fuel,4750,2,7.69,0,local fuel payment,0
+25.04,0,fuel,2628,2,8.84,0,local fuel payment,0
+83.96,22,restaurant,1714,8,16.41,0,local fuel payment,0
+23.3,2,electronics,2779,2,5.4,0,local fuel payment,0
+106.23,0,electronics,887,1,9.69,0,monthly subscription,0
+161.63,22,travel,454,3,94.62,0,grocery purchase,0
+78.77,4,electronics,3390,4,36.85,0,local fuel payment,0
+41.01,19,travel,4930,3,51.31,1,cash withdrawal abroad,1
+85.97,0,fuel,4230,4,11.03,0,grocery purchase,0
+40.1,3,online,2918,3,5.7,0,grocery purchase,0
+139.15,2,fuel,202,5,14.36,0,grocery purchase,0
+8.75,16,travel,4939,3,9.22,0,local fuel payment,0
+39.03,14,restaurant,2248,3,40.04,0,grocery purchase,0
+7.46,11,restaurant,1449,2,44.04,0,local fuel payment,0
+12.24,5,electronics,4462,4,19.37,1,monthly subscription,0
